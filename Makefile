@@ -1,6 +1,6 @@
 CXX      := g++
 CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -pthread
-TARGET   := dnc_parallel_demo
+TARGET   := parallel_dnc_demo
 SRC      := main.cpp
 
 all: $(TARGET)
